@@ -1,0 +1,74 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/img"
+    android:padding="12dp"
+    android:layout_margin="10dp">
+
+    <!-- Gambar -->
+    <ImageView
+        android:id="@+id/imgProduk"
+        android:layout_width="0dp"
+        android:layout_height="180dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bacery12"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Nama -->
+    <TextView
+        android:id="@+id/txtNama"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Sourdough"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#FFF8DC"
+        app:layout_constraintTop_toBottomOf="@id/imgProduk"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Harga -->
+    <TextView
+        android:id="@+id/txtHarga"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rp 60.000"
+        android:textColor="#FFD700"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtNama"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="4dp"/>
+
+    <!-- Deskripsi -->
+    <TextView
+        android:id="@+id/txtDeskripsi"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Kulit garing di luar, lembut dan chewy di dalam. Sourdough dengan signature rasa sedikit asam yang bikin nagih."
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/txtHarga"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp"/>
+
+    <!-- Tombol Order -->
+    <Button
+        android:id="@+id/btnOrder"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Order"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#8B4513"
+        app:layout_constraintTop_toBottomOf="@id/txtDeskripsi"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
